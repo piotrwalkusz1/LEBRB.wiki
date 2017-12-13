@@ -5,3 +5,9 @@ LEBRB (this is a codename) stands for Learn English By Reading Books. The web ap
 3) Read the text paying attention to the context in which newly learned words occurred.
 
 Repeat these steps wisely choosing proper text to your language level. You will get information about the count of unknown words in a text so if their amount exceeds 200, consider choosing other text.
+
+# Features
+- tracking of already learned words and displaying the progress of studying
+- access to the web application without registration (no progress is saved)
+- the curated list of books appropriate for different levels of advancements
+- the possibility of sending a correction of a translation
